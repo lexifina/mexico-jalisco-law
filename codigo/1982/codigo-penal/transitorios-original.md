@@ -14,7 +14,7 @@ Lic. Fco. Javier Ramírez Acuña.
 Dip. Antonio Vizcaíno Barajas
 Dip. Santiago Camarena F.
 Dip. Dr. J. Antonio Barba Borrego
-Dip. Lic. Porfirio Cortés Silva
+Dip. Lic. Profirio Cortés Silva
 Dip. Gmo. Ramón de Alba González
 Dip. Ma. del Rosario Díaz Rosas
 Dip. Profr. Gustavo García Villa
@@ -40,4 +40,4 @@ EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 Lic. Flavio Romero de Velasco
 EL SECRETARIO GENERAL DE GOBIERNO
 Lic. Alfonso de Alba Martín
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CODIGO.
