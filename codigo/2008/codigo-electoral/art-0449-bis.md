@@ -13,9 +13,7 @@ IX. No reembolsar los recursos provenientes del financiamiento público no ejerc
 X. El incumplimiento de las resoluciones y acuerdos del Instituto Nacional Electoral o del Instituto Electoral.
 XI. La contratación, en forma directa o por terceras personas, de tiempo en cualquier modalidad en radio o televisión;
 XII. La obtención de bienes inmuebles con recursos provenientes del financiamiento público o privado;
-(NOTA: EL 29 DE SEPTIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS OCTAVO, NOVENO, TEMA 3.1, DÉCIMO PRIMERO Y DÉCIMO CUARTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 165/2020 Y SUS ACUMULADAS 166/2020 Y 234/2020, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN XIII DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 30 DE SEPTIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-(REFORMADA, P.O. 1 DE JULIO DE 2020)
-XIII. La difusión de propaganda política o electoral que contenga expresiones que calumnien a las personas, INSTITUCIONES O LOS PARTIDOS POLÍTICOS o constituya violencia política contra las mujeres en razón de género;
+XIII. La difusión de propaganda política o electoral que contenga expresiones que calumnien a las personas, instituciones o los partidos políticos;
 XIV. La omisión o el incumplimiento de la obligación de proporcionar en tiempo y forma, la información que les sea solicitada por los órganos del Instituto Nacional Electoral o del Instituto Electoral, y
 XV. El incumplimiento de cualquiera de las disposiciones contenidas en la Ley General, este Código; y demás disposiciones aplicables.
 Capítulo Quinto
